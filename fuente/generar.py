@@ -218,6 +218,23 @@ def presentacion(datos, paleta):
     return imagen('presentacion', alt, '100%')
 
 
+def titulo_proyectos(texto, colores):
+    """Separa la presentación de las tarjetas. Va sobre el fondo de GitHub, no sobre una tarjeta."""
+    for suf, w, h, z, p, y in (('', 1200, 122, 54, 30, 80), ('-celular', 600, 122, 60, 30, 82)):
+        for tema, t in TEMAS.items():
+            d, x = TITULO.trazar(texto, M + 4, y, z, -.015)
+            fin = w - M - 4
+            inicio = fin - 4 * p
+            if x + 60 > inicio:
+                sys.exit(f'El título «{texto}» es muy largo.')
+            b = trazo(d, t['tinta'])
+            b += f'<path d="M{x + 28:.1f} {y - p / 2}H{inicio - 28}" stroke="{TEMAS[tema]["linea"]}" stroke-width="2"/>'
+            for n, (pieza, giro) in enumerate((('puente', 0), ('circulo', 0), ('cuarto', 0), ('puente', 2))):
+                b += f'<path d="{PIEZA[pieza]}" transform="translate({inicio + n * p} {y - p}) scale({p}) rotate({giro * 90} .5 .5)" fill="{colores[n]}"/>'
+            guardar(f'proyectos{suf}-{tema}.svg', w, h, b, texto)
+    return imagen('proyectos', texto, '100%')
+
+
 def nota(texto):
     for suf, w, z, l in (('', 1200, 23, 34), ('-celular', 600, 25, 36)):
         filas = DATO.renglones(texto, z, -.02, w - 2 * M - 8)
@@ -267,7 +284,7 @@ def main():
         '<!-- Este archivo se genera. Edita perfil.json y ejecuta: python fuente/generar.py -->',
         '<picture><source media="(prefers-color-scheme: dark)" srcset="img/portada-dark.svg">'
         f'<img src="img/portada-light.svg" alt="{escape(dicho)}" width="100%"></picture>'
-        + presentacion(datos, paleta),
+        + presentacion(datos, paleta) + titulo_proyectos(datos['titulo_proyectos'], [paleta[c] for c in datos['columna']]),
         # Sin espacios entre imágenes: dos de 50 % llenan el renglón
         ''.join(tarjeta(c, paleta[c['color']]) for c in datos['tarjetas']),
         nota(datos['nota']) + ''.join(boton(b, n == 0, len(datos['botones'])) for n, b in enumerate(datos['botones'])),
