@@ -1,0 +1,3 @@
+<path d="M60 0 112 30V90L60 120 8 90V30Z" fill="{tinta}"/>
+<path d="M60 28 90 80H30Z" fill="{color}"/>
+<path d="M60 28 90 80H30ZM60 0V28M112 30 90 80 112 90M8 30 30 80 8 90M30 80 60 120 90 80M8 30 60 28 112 30" fill="none" stroke="{fondo}" stroke-width="4" stroke-linejoin="round"/>

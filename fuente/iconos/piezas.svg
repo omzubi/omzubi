@@ -1,0 +1,4 @@
+<path d="M0 0H56V56A56 56 0 0 1 0 0Z" fill="{tinta}"/>
+<circle cx="92" cy="28" r="28" fill="{color}"/>
+<path d="M0 120A56 56 0 0 1 56 64V120Z" fill="{tinta}"/>
+<path d="M64 64H120V120A56 56 0 0 1 64 64Z" fill="{tinta}"/>

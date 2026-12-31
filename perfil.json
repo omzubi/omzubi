@@ -1,0 +1,119 @@
+{
+  "frase": {
+    "linea1": "I’m Omar. I build tools",
+    "linea2": "that",
+    "cursiva": "fix real problems."
+  },
+  "presentacion": "I’m a full-stack developer in Matamoros, Mexico. For 5+ years I’ve built software for manufacturing and logistics: internal systems, integrations, and apps connected to plant equipment.",
+  "stack": [
+    {
+      "nombre": "Main stack",
+      "texto": "C#, .NET, SQL Server, REST APIs",
+      "pieza": "puente",
+      "color": "azul"
+    },
+    {
+      "nombre": "My own projects",
+      "texto": "TypeScript, React, Next.js, Astro, Blazor, PostgreSQL",
+      "pieza": "circulo",
+      "color": "ambar"
+    },
+    {
+      "nombre": "On the plant floor",
+      "texto": "PLC integration, Windows Forms",
+      "pieza": "cuarto",
+      "color": "verde"
+    }
+  ],
+  "nota": "Most of my repositories are private. Links open the live site or a write-up.",
+  "colores": {
+    "azul": "#7fb3c2",
+    "ambar": "#ffc53d",
+    "verde": "#8cc25a",
+    "lila": "#b0afbf"
+  },
+  "columna": [
+    "azul",
+    "ambar",
+    "verde",
+    "lila"
+  ],
+  "tarjetas": [
+    {
+      "id": "rpg-sidekick",
+      "titulo": "RPG Sidekick",
+      "texto": "D&D 5e character sheet",
+      "etiqueta": "In development",
+      "color": "azul",
+      "icono": "dado",
+      "enlace": "https://sidekick.omzubi.dev"
+    },
+    {
+      "id": "matchamoros",
+      "titulo": "Matchamoros",
+      "texto": "Local coffee shop map",
+      "etiqueta": "In development",
+      "color": "verde",
+      "icono": "marcador-taza",
+      "enlace": "https://matchamoros.omzubi.dev"
+    },
+    {
+      "id": "event-manager",
+      "titulo": "Event Manager",
+      "texto": "Costs, vendors, payments",
+      "etiqueta": "In development",
+      "color": "lila",
+      "icono": "lugares",
+      "enlace": "https://omzubi.dev/projects/event-manager/"
+    },
+    {
+      "id": "power-supply-manager",
+      "titulo": "Power Supply Manager",
+      "texto": "PLC control, 24/7 production",
+      "etiqueta": "",
+      "color": "ambar",
+      "icono": "corriente",
+      "enlace": "https://omzubi.dev/projects/power-supply-manager/"
+    },
+    {
+      "id": "skin-cancer-detection",
+      "titulo": "Skin cancer detection",
+      "texto": "AI thesis, patent pending",
+      "etiqueta": "",
+      "color": "ambar",
+      "icono": "analisis",
+      "enlace": "https://omzubi.dev/projects/skin-cancer-detection/"
+    },
+    {
+      "id": "lab",
+      "titulo": "Lab",
+      "texto": "Concept sites and experiments",
+      "etiqueta": "",
+      "color": "azul",
+      "icono": "piezas",
+      "enlace": "https://omzubi.dev/lab/"
+    }
+  ],
+  "botones": [
+    {
+      "id": "sitio",
+      "texto": "omzubi.dev",
+      "enlace": "https://omzubi.dev"
+    },
+    {
+      "id": "espanol",
+      "texto": "Español",
+      "enlace": "https://omzubi.dev/es/"
+    },
+    {
+      "id": "cv",
+      "texto": "Resume",
+      "enlace": "https://omzubi.dev/cv/omar-puente-resume.pdf"
+    },
+    {
+      "id": "linkedin",
+      "texto": "LinkedIn",
+      "enlace": "https://www.linkedin.com/in/hopuentescm"
+    }
+  ]
+}
