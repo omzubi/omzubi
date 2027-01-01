@@ -149,7 +149,7 @@ def portada(datos, colores):
                 f'<g clip-path="url(#k)"><path d="M0 0H1200V{h}H0Z" fill="{t["fondo"]}"/>{columna(t, colores)}</g>'
                 f'<rect x="{M + 1}" y="1" width="{1198 - 2 * M}" height="{h - 2}" rx="23" fill="none" stroke="{t["linea"]}" stroke-width="2"/>'
                 + logo_vivo(76, 58, 64, i) + trazo(MARCA.trazar('omzubi', 160, 106, 52, -.01)[0], i)
-                + trazo(l1, i) + trazo(l2, i) + trazo(l3, i), dicho)
+                + f'<g transform="translate(12 30) scale(0.9)">{trazo(l1, i)}{trazo(l2, i)}{trazo(l3, i)}</g>', dicho)
     return dicho
 
 
@@ -214,7 +214,8 @@ def presentacion(datos, paleta):
                 if columnas == 1:
                     y += 98 + (len(renglones) - 1) * lv + 34
             h = y + 98 + (max(map(len, celdas)) - 1) * lv + 44 if columnas > 1 else y + 6
-            guardar(f'presentacion{suf}-{tema}.svg', w, h + 2 * M, marco(t, w, h) + b, alt)
+            contenido = f'<g transform="translate(60 22) scale(0.9)">{b}</g>' if suf == '' else b
+            guardar(f'presentacion{suf}-{tema}.svg', w, h + 2 * M, marco(t, w, h) + contenido, alt)
     return imagen('presentacion', alt, '100%')
 
 
